@@ -311,7 +311,7 @@ CREATE TABLE transactions (
 
 This project is licensed under the **MIT License**. See [LICENSE](LICENSE) file for details.
 
-**Copyright © 2024 Habib Rehman** — All rights reserved under MIT License terms.
+**Copyright © 2026 Habib Rehman** — All rights reserved under MIT License terms.
 
 ---
 
