@@ -1,5 +1,10 @@
 # 📚 Muslim Model School Library Management System
 
+[![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub Stars](https://img.shields.io/github/stars/hrhashmi03-lgtm/library-management-system-.svg?style=social)](https://github.com/hrhashmi03-lgtm/library-management-system-)
+[![GitHub forks](https://img.shields.io/github/forks/hrhashmi03-lgtm/library-management-system-.svg?style=social)](https://github.com/hrhashmi03-lgtm/library-management-system-)
+
 **Production-Grade Offline Library Management System**  
 *Version 8.0 | Modern Education with Moral Education*
 
@@ -305,6 +310,8 @@ CREATE TABLE transactions (
 ## 📝 License
 
 This project is licensed under the **MIT License**. See [LICENSE](LICENSE) file for details.
+
+**Copyright © 2024 Habib Rehman** — All rights reserved under MIT License terms.
 
 ---
 
